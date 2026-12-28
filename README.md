@@ -36,9 +36,9 @@ Ask the agent to remember a lesson, or run **`/pi-mem`** to browse and manage me
 | `/pi-mem audit` | Have the model propose cleanups for you to approve |
 | `/pi-mem reload` | Apply configuration changes |
 
-Settings live in `~/.pi/agent/pi-mem.json`. By default each lesson has up to 20 words, and recall is limited to 30 lessons or 8 KiB per scope.
+Settings live in `pi-mem.json` in Pi’s agent directory (normally `~/.pi/agent/`). By default each lesson has up to 20 words, and recall is limited to 30 lessons or 8 KiB per scope.
 
-**Store no secrets.** The database is private to your user but not encrypted, and recalled lessons go to the selected model. Automatic backups are off by default. Back up before upgrading.
+**Store no secrets.** New databases are readable only by your user but not encrypted, and recalled lessons go to the selected model. Automatic backups are off by default. Back up before upgrading.
 
 ## Topics
 

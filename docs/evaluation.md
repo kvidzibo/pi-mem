@@ -1,6 +1,6 @@
 # Evaluate candidates
 
-Review what agents submitted and choose what becomes shared memory. Start it from `/pi-mem` or with `/pi-mem evaluate`.
+Review what agents submitted and choose what becomes shared memory. Start it from `/pi-mem`, which asks for confirmation, or with `/pi-mem evaluate`, which sends the candidates to the model immediately.
 
 - **Evaluate candidates…** sends **all pending candidates across all projects** to the current model, including original submissions, evidence, dates, origins, and previous similarity judgments. Menu dispatch asks for confirmation; `/pi-mem evaluate` authorizes it directly. This deliberately adds model-visible data and starts a turn; ordinary sessions never receive the candidate pool.
   - The model submits `memory_evaluate` with the staged evaluation ID and a complete partition of candidate IDs into equivalent groups or singletons. It proposes clearer combined wording, concise evidence, scope, and a promotion recommendation. Conditions and commands must stay supported by the original evidence. Uncertain or conflicting advice should remain separate; past groupings are suggestions, not authority.
